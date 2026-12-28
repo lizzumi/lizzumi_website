@@ -7,6 +7,9 @@
       ".gitignore",
       ".firebase/**",
       ".git/**",
+      ".github/**",
+      "gha-creds-*.json",
+      "**/*.log",
       "CNAME",
       "_config.yml",
       "**/node_modules/**"
